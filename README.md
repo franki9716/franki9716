@@ -14,3 +14,4 @@ Most of my work lives in private repositories. Happy to talk about it.
 
 - Malt: https://www.malt.com/profile/franciscocamaralopez
 - LinkedIn: https://www.linkedin.com/in/francisco-c%C3%A1mara-l%C3%B3pez-7a654210b/
+- Citalto (my own project): https://citalto.com — online booking, appointment reminders and AI assistants for small businesses in Murcia
